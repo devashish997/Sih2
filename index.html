@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Gaming Hub - Master Technology Through Interactive Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Floating Particles -->
+        <div class="floating-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <div class="nav-brand">🎮 Tech Gaming Hub</div>
+            <div class="nav-links">
+                <a href="#" onclick="showWelcome()">Home</a>
+                <a href="#" onclick="showAbout()">About</a>
+                <a href="#" onclick="showResources()">Resources</a>
+                <a href="#" onclick="showProfile()">Profile</a>
+                <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+            </div>
+        </nav>
+
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-bg"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-badge">🏆 #1 Tech Learning Platform</div>
+                        <h1 class="hero-title">Master Technology Through <span class="gradient-text">Interactive Gaming</span></h1>
+                        <p class="hero-subtitle">Transform complex technical concepts into engaging, visual experiences. Build real skills while having fun with our scientifically-designed learning games.</p>
+                        <div class="hero-actions">
+                            <button class="btn btn--primary btn--lg cta-pulse" onclick="showGameSelection()">
+                                🚀 Start Your Journey
+                            </button>
+                            <button class="btn btn--outline btn--lg" onclick="showAbout()">
+                                📖 Learn More
+                            </button>
+                        </div>
+                        <div class="hero-trust">
+                            <span>Trusted by 125,000+ learners worldwide</span>
+                            <div class="trust-logos">
+                                <span>👨‍💻</span><span>👩‍💻</span><span>👨‍🎓</span><span>👩‍🎓</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Animated Stats Section -->
+            <section class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-card glassmorphism">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-number" data-target="125000">0</div>
+                            <div class="stat-label">Active Learners</div>
+                        </div>
+                        <div class="stat-card glassmorphism">
+                            <div class="stat-icon">🎮</div>
+                            <div class="stat-number" data-target="450000">0</div>
+                            <div class="stat-label">Games Completed</div>
+                        </div>
+                        <div class="stat-card glassmorphism">
+                            <div class="stat-icon">📈</div>
+                            <div class="stat-number" data-target="87">0</div>
+                            <div class="stat-label">Skills Improved</div>
+                        </div>
+                        <div class="stat-card glassmorphism">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-number" data-target="94">0</div>
+                            <div class="stat-label">Success Rate %</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Why Choose Our Platform?</h2>
+                        <p>Experience learning like never before with our innovative approach</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🧠</div>
+                            <h3>Cognitive Enhancement</h3>
+                            <p>Our games are scientifically designed to improve memory, focus, and problem-solving skills essential for tech careers.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📊</div>
+                            <h3>Progress Tracking</h3>
+                            <p>Detailed analytics and achievement systems help you monitor your growth and celebrate every milestone.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎯</div>
+                            <h3>Skill-Based Learning</h3>
+                            <p>Focus on specific technical domains like programming logic, cybersecurity awareness, and cognitive agility.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🏆</div>
+                            <h3>Gamified Experience</h3>
+                            <p>Earn badges, compete on leaderboards, and unlock achievements as you master each technical concept.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="testimonials-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>What Our Learners Say</h2>
+                        <p>Join thousands of successful tech professionals who started their journey here</p>
+                    </div>
+                    <div class="testimonials-carousel" id="testimonials-carousel">
+                        <div class="testimonial-card active" data-index="0">
+                            <div class="testimonial-content">
+                                <div class="quote-mark">"</div>
+                                <p>This platform transformed how I learn programming concepts. The visual approach makes complex algorithms so much easier to understand!</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">👩‍💻</div>
+                                <div class="author-info">
+                                    <div class="author-name">Sarah Chen</div>
+                                    <div class="author-role">Computer Science Student</div>
+                                    <div class="author-rating">⭐⭐⭐⭐⭐</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card" data-index="1">
+                            <div class="testimonial-content">
+                                <div class="quote-mark">"</div>
+                                <p>Cyber Quest helped me identify security threats I never knew existed. Essential training for anyone in tech!</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">👨‍💼</div>
+                                <div class="author-info">
+                                    <div class="author-name">Michael Rodriguez</div>
+                                    <div class="author-role">IT Security Analyst</div>
+                                    <div class="author-rating">⭐⭐⭐⭐⭐</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card" data-index="2">
+                            <div class="testimonial-content">
+                                <div class="quote-mark">"</div>
+                                <p>The Memory Challenge improved my focus and pattern recognition skills dramatically. Great for cognitive development!</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">👩‍🎨</div>
+                                <div class="author-info">
+                                    <div class="author-name">Emma Johnson</div>
+                                    <div class="author-role">UX Designer</div>
+                                    <div class="author-rating">⭐⭐⭐⭐</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" onclick="previousTestimonial()">❮</button>
+                        <div class="carousel-dots">
+                            <span class="dot active" onclick="showTestimonial(0)"></span>
+                            <span class="dot" onclick="showTestimonial(1)"></span>
+                            <span class="dot" onclick="showTestimonial(2)"></span>
+                        </div>
+                        <button class="carousel-btn next" onclick="nextTestimonial()">❯</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="container">
+                    <div class="cta-card glassmorphism">
+                        <h2>Ready to Transform Your Tech Skills?</h2>
+                        <p>Join over 125,000 learners who are already mastering technology through interactive gaming</p>
+                        <button class="btn btn--primary btn--xl cta-pulse" onclick="showGameSelection()">
+                            🎮 Start Playing Now - It's Free!
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="container">
+                    <div class="footer-content">
+                        <div class="footer-section">
+                            <h3>🎮 Tech Gaming Hub</h3>
+                            <p>The world's most engaging platform for learning technology through interactive gaming experiences.</p>
+                            <div class="social-links">
+                                <a href="#" target="_blank">📧</a>
+                                <a href="#" target="_blank">🐦</a>
+                                <a href="#" target="_blank">💼</a>
+                                <a href="#" target="_blank">📘</a>
+                            </div>
+                        </div>
+                        <div class="footer-section">
+                            <h4>Platform</h4>
+                            <a href="#" onclick="showGameSelection()">Games</a>
+                            <a href="#" onclick="showResources()">Resources</a>
+                            <a href="#" onclick="showProfile()">Progress</a>
+                            <a href="#" onclick="showAbout()">About</a>
+                        </div>
+                        <div class="footer-section">
+                            <h4>Support</h4>
+                            <a href="#" onclick="showHelp()">Help Center</a>
+                            <a href="#" onclick="showContact()">Contact Us</a>
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                        </div>
+                        <div class="footer-section">
+                            <h4>Community</h4>
+                            <a href="#" onclick="showCommunity()">Forums</a>
+                            <a href="#" onclick="showLeaderboard()">Leaderboards</a>
+                            <a href="#">Discord</a>
+                            <a href="#">Newsletter</a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 Tech Gaming Hub. All rights reserved. Made with ❤️ for tech learners worldwide.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Enhanced Game Selection Screen -->
+        <div id="game-selection" class="screen">
+            <div class="container">
+                <div class="page-header">
+                    <div class="breadcrumb">
+                        <button class="btn btn--outline btn--sm" onclick="showWelcome()">← Home</button>
+                        <span>/</span>
+                        <span>Games</span>
+                    </div>
+                    <h1>Choose Your Challenge</h1>
+                    <p>Select a game that matches your learning goals and skill level</p>
+                </div>
+                
+                <div class="games-showcase">
+                    <!-- Code Runner Game Card -->
+                    <div class="game-showcase-card" onclick="showGameDetails('codeRunner')">
+                        <div class="game-thumbnail">
+                            <div class="game-icon-large">🤖</div>
+                            <div class="game-overlay">
+                                <button class="play-btn">▶ Play Now</button>
+                                <button class="details-btn" onclick="event.stopPropagation(); showGameDetails('codeRunner')">📖 Details</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-header">
+                                <h3>Code Runner</h3>
+                                <div class="game-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">4.8 (1,250 reviews)</span>
+                                </div>
+                            </div>
+                            <p class="game-description">Master programming fundamentals through intuitive drag-and-drop gameplay. Build logical thinking, understand algorithms, and learn coding concepts without writing a single line of code.</p>
+                            <div class="game-tags">
+                                <span class="tag programming">Visual Programming</span>
+                                <span class="tag logic">Algorithm Logic</span>
+                                <span class="tag">Problem Solving</span>
+                            </div>
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Difficulty:</span>
+                                    <span class="difficulty-meter">
+                                        <span class="difficulty-fill" style="width: 60%"></span>
+                                    </span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Avg. Time:</span>
+                                    <span>10-20 min</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Completion:</span>
+                                    <span class="completion-rate">87%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cyber Quest Game Card -->
+                    <div class="game-showcase-card" onclick="showGameDetails('cyberQuest')">
+                        <div class="game-thumbnail">
+                            <div class="game-icon-large">🛡️</div>
+                            <div class="game-overlay">
+                                <button class="play-btn">▶ Play Now</button>
+                                <button class="details-btn" onclick="event.stopPropagation(); showGameDetails('cyberQuest')">📖 Details</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-header">
+                                <h3>Cyber Quest</h3>
+                                <div class="game-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">4.9 (980 reviews)</span>
+                                </div>
+                            </div>
+                            <p class="game-description">Become a cybersecurity expert through real-world scenarios and threat simulations. Learn to identify phishing, secure networks, and protect digital assets through interactive challenges.</p>
+                            <div class="game-tags">
+                                <span class="tag security">Threat Detection</span>
+                                <span class="tag security">Security Analysis</span>
+                                <span class="tag">Risk Assessment</span>
+                            </div>
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Difficulty:</span>
+                                    <span class="difficulty-meter">
+                                        <span class="difficulty-fill" style="width: 70%"></span>
+                                    </span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Avg. Time:</span>
+                                    <span>5-15 min</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Completion:</span>
+                                    <span class="completion-rate">72%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Memory Challenge Game Card -->
+                    <div class="game-showcase-card" onclick="showGameDetails('memoryChallenge')">
+                        <div class="game-thumbnail">
+                            <div class="game-icon-large">🧠</div>
+                            <div class="game-overlay">
+                                <button class="play-btn">▶ Play Now</button>
+                                <button class="details-btn" onclick="event.stopPropagation(); showGameDetails('memoryChallenge')">📖 Details</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-header">
+                                <h3>Memory Challenge</h3>
+                                <div class="game-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">4.7 (756 reviews)</span>
+                                </div>
+                            </div>
+                            <p class="game-description">Enhance your memory, concentration, and cognitive abilities through progressive pattern challenges. Improve working memory and develop mental agility essential for tech careers.</p>
+                            <div class="game-tags">
+                                <span class="tag cognitive">Pattern Recognition</span>
+                                <span class="tag cognitive">Working Memory</span>
+                                <span class="tag">Concentration</span>
+                            </div>
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Difficulty:</span>
+                                    <span class="difficulty-meter">
+                                        <span class="difficulty-fill" style="width: 40%"></span>
+                                    </span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Avg. Time:</span>
+                                    <span>5-10 min</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Completion:</span>
+                                    <span class="completion-rate">91%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommended Section -->
+                <section class="recommended-section">
+                    <h2>🌟 Recommended Learning Path</h2>
+                    <div class="learning-path">
+                        <div class="path-step completed">
+                            <div class="step-number">1</div>
+                            <div class="step-info">
+                                <h4>Memory Challenge</h4>
+                                <p>Build cognitive foundation</p>
+                            </div>
+                        </div>
+                        <div class="path-connector"></div>
+                        <div class="path-step active">
+                            <div class="step-number">2</div>
+                            <div class="step-info">
+                                <h4>Code Runner</h4>
+                                <p>Develop logical thinking</p>
+                            </div>
+                        </div>
+                        <div class="path-connector"></div>
+                        <div class="path-step">
+                            <div class="step-number">3</div>
+                            <div class="step-info">
+                                <h4>Cyber Quest</h4>
+                                <p>Master security awareness</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quick Stats -->
+                <div class="quick-stats">
+                    <div class="quick-stat">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-info">
+                            <div class="stat-number">0</div>
+                            <div class="stat-label">Achievements Earned</div>
+                        </div>
+                    </div>
+                    <div class="quick-stat">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-info">
+                            <div class="stat-number">0</div>
+                            <div class="stat-label">Hours Played</div>
+                        </div>
+                    </div>
+                    <div class="quick-stat">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-info">
+                            <div class="stat-number">0</div>
+                            <div class="stat-label">Skills Improved</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Detail Modal -->
+        <div id="game-detail-modal" class="modal hidden">
+            <div class="modal-overlay" onclick="closeGameDetails()"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="modal-game-title">Game Details</h2>
+                    <button class="modal-close" onclick="closeGameDetails()">✕</button>
+                </div>
+                <div class="modal-body" id="modal-game-content">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn--primary btn--lg" id="modal-play-btn">🎮 Start Playing</button>
+                    <button class="btn btn--outline" onclick="closeGameDetails()">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Screen -->
+        <div id="about-screen" class="screen">
+            <div class="container">
+                <div class="page-header">
+                    <div class="breadcrumb">
+                        <button class="btn btn--outline btn--sm" onclick="showWelcome()">← Home</button>
+                        <span>/</span>
+                        <span>About</span>
+                    </div>
+                    <h1>About Tech Gaming Hub</h1>
+                    <p>Revolutionizing tech education through gamification</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-section">
+                        <h2>Our Mission</h2>
+                        <p>We believe that learning technology should be engaging, accessible, and effective. Our mission is to transform complex technical concepts into interactive, enjoyable experiences that accelerate skill development and boost confidence in tech careers.</p>
+                    </div>
+                    
+                    <div class="about-section">
+                        <h2>The Science Behind Our Games</h2>
+                        <p>Each game is scientifically designed using principles of cognitive psychology, educational neuroscience, and gamification theory. We focus on three core areas:</p>
+                        <div class="science-points">
+                            <div class="science-point">
+                                <div class="point-icon">🧠</div>
+                                <div class="point-content">
+                                    <h4>Cognitive Load Theory</h4>
+                                    <p>Our games carefully manage information processing to maximize learning efficiency</p>
+                                </div>
+                            </div>
+                            <div class="science-point">
+                                <div class="point-icon">🎯</div>
+                                <div class="point-content">
+                                    <h4>Spaced Repetition</h4>
+                                    <p>Progressive difficulty and skill reinforcement ensure long-term retention</p>
+                                </div>
+                            </div>
+                            <div class="science-point">
+                                <div class="point-icon">⚡</div>
+                                <div class="point-content">
+                                    <h4>Flow State</h4>
+                                    <p>Balanced challenge and skill development keep learners in optimal learning zones</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resources Screen -->
+        <div id="resources-screen" class="screen">
+            <div class="container">
+                <div class="page-header">
+                    <div class="breadcrumb">
+                        <button class="btn btn--outline btn--sm" onclick="showWelcome()">← Home</button>
+                        <span>/</span>
+                        <span>Resources</span>
+                    </div>
+                    <h1>Learning Resources</h1>
+                    <p>Expand your knowledge with our curated learning materials</p>
+                </div>
+                
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon">💻</div>
+                        <h3>Introduction to Algorithms</h3>
+                        <p class="resource-category">Programming</p>
+                        <p>Discover the fundamental building blocks of programming logic and computational thinking.</p>
+                        <div class="resource-meta">
+                            <span class="read-time">📖 8 min read</span>
+                            <button class="btn btn--sm btn--primary">Read Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="resource-card">
+                        <div class="resource-icon">🔒</div>
+                        <h3>Cybersecurity Best Practices</h3>
+                        <p class="resource-category">Security</p>
+                        <p>Essential security practices every tech professional should know to protect digital assets.</p>
+                        <div class="resource-meta">
+                            <span class="read-time">📖 12 min read</span>
+                            <button class="btn btn--sm btn--primary">Read Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="resource-card">
+                        <div class="resource-icon">🧠</div>
+                        <h3>Memory and Learning Techniques</h3>
+                        <p class="resource-category">Cognitive Science</p>
+                        <p>Science-backed techniques for improving memory retention and accelerating skill development.</p>
+                        <div class="resource-meta">
+                            <span class="read-time">📖 6 min read</span>
+                            <button class="btn btn--sm btn--primary">Read Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Screen -->
+        <div id="profile-screen" class="screen">
+            <div class="container">
+                <div class="page-header">
+                    <div class="breadcrumb">
+                        <button class="btn btn--outline btn--sm" onclick="showWelcome()">← Home</button>
+                        <span>/</span>
+                        <span>Profile</span>
+                    </div>
+                    <h1>Your Learning Journey</h1>
+                    <p>Track your progress and celebrate your achievements</p>
+                </div>
+                
+                <div class="profile-content">
+                    <div class="profile-stats">
+                        <div class="profile-card">
+                            <h3>🏆 Achievements</h3>
+                            <div class="achievements-grid">
+                                <div class="achievement-badge">
+                                    <div class="badge-icon">🏆</div>
+                                    <div class="badge-info">
+                                        <div class="badge-name">First Steps</div>
+                                        <div class="badge-desc">Complete your first game</div>
+                                    </div>
+                                </div>
+                                <div class="achievement-badge locked">
+                                    <div class="badge-icon">👨‍💻</div>
+                                    <div class="badge-info">
+                                        <div class="badge-name">Code Master</div>
+                                        <div class="badge-desc">Complete all Code Runner levels</div>
+                                    </div>
+                                </div>
+                                <div class="achievement-badge locked">
+                                    <div class="badge-icon">🛡️</div>
+                                    <div class="badge-info">
+                                        <div class="badge-name">Cyber Guardian</div>
+                                        <div class="badge-desc">Perfect score in Cyber Quest</div>
+                                    </div>
+                                </div>
+                                <div class="achievement-badge locked">
+                                    <div class="badge-icon">🧠</div>
+                                    <div class="badge-info">
+                                        <div class="badge-name">Memory Expert</div>
+                                        <div class="badge-desc">Reach level 10 in Memory Challenge</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Original Game Screens (Code Runner, Cyber Quest, Memory Challenge) -->
+        <!-- Code Runner Game -->
+        <div id="code-runner-game" class="screen">
+            <div class="container">
+                <div class="game-header">
+                    <h2>🤖 Code Runner</h2>
+                    <div class="game-stats">
+                        <span>Level: <span id="cr-level">1</span></span>
+                        <span>Moves: <span id="cr-moves">0</span></span>
+                        <span>Score: <span id="cr-score">0</span></span>
+                    </div>
+                    <button class="btn btn--outline btn--sm" onclick="showGameSelection()">← Back to Games</button>
+                </div>
+                
+                <div class="game-container">
+                    <div class="code-runner-area">
+                        <div class="game-grid" id="cr-grid"></div>
+                        <div class="controls-panel">
+                            <h4>Programming Commands</h4>
+                            <div class="command-blocks">
+                                <div class="command-block" draggable="true" data-command="moveUp">↑ Move Up</div>
+                                <div class="command-block" draggable="true" data-command="moveDown">↓ Move Down</div>
+                                <div class="command-block" draggable="true" data-command="moveLeft">← Move Left</div>
+                                <div class="command-block" draggable="true" data-command="moveRight">→ Move Right</div>
+                                <div class="command-block" draggable="true" data-command="collect">🔧 Collect Item</div>
+                            </div>
+                            <div class="program-area">
+                                <h5>Your Program:</h5>
+                                <div class="program-sequence" id="program-sequence"></div>
+                                <div class="program-controls">
+                                    <button class="btn btn--primary" onclick="runProgram()">▶️ Run Program</button>
+                                    <button class="btn btn--secondary" onclick="clearProgram()">🗑️ Clear</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="objectives-panel">
+                        <h4>Objectives</h4>
+                        <ul id="objectives-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cyber Quest Game -->
+        <div id="cyber-quest-game" class="screen">
+            <div class="container">
+                <div class="game-header">
+                    <h2>🛡️ Cyber Quest</h2>
+                    <div class="game-stats">
+                        <span>Score: <span id="cq-score">0</span></span>
+                        <span>Question: <span id="cq-question-number">1</span></span>
+                        <span>Accuracy: <span id="cq-accuracy">100%</span></span>
+                    </div>
+                    <button class="btn btn--outline btn--sm" onclick="showGameSelection()">← Back to Games</button>
+                </div>
+                
+                <div class="quiz-container">
+                    <div class="question-card">
+                        <div class="question-category" id="cq-category"></div>
+                        <h3 class="question-text" id="cq-question"></h3>
+                        <div class="options-list" id="cq-options"></div>
+                        <div class="question-feedback" id="cq-feedback"></div>
+                        <button class="btn btn--primary" id="cq-next" onclick="nextQuestion()" style="display: none;">Next Question →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Memory Challenge Game -->
+        <div id="memory-challenge-game" class="screen">
+            <div class="container">
+                <div class="game-header">
+                    <h2>🧠 Memory Challenge</h2>
+                    <div class="game-stats">
+                        <span>Level: <span id="mc-level">1</span></span>
+                        <span>Score: <span id="mc-score">0</span></span>
+                        <span>Sequence: <span id="mc-sequence-length">3</span></span>
+                    </div>
+                    <button class="btn btn--outline btn--sm" onclick="showGameSelection()">← Back to Games</button>
+                </div>
+                
+                <div class="memory-game-area">
+                    <div class="game-status" id="mc-status">Get ready! Watch the sequence...</div>
+                    <div class="memory-grid" id="mc-grid">
+                        <div class="memory-button" data-color="red"></div>
+                        <div class="memory-button" data-color="blue"></div>
+                        <div class="memory-button" data-color="green"></div>
+                        <div class="memory-button" data-color="yellow"></div>
+                        <div class="memory-button" data-color="purple"></div>
+                        <div class="memory-button" data-color="orange"></div>
+                    </div>
+                    <div class="memory-controls">
+                        <button class="btn btn--primary" id="mc-start" onclick="startMemoryGame()">Start Game</button>
+                        <button class="btn btn--secondary" id="mc-reset" onclick="resetMemoryGame()" style="display: none;">Reset</button>
+                    </div>
+                    <div class="progress-indicators">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="mc-progress"></div>
+                        </div>
+                        <div class="timer-display" id="mc-timer">Time: 0s</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
